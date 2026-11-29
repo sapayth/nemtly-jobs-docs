@@ -13,10 +13,12 @@ _What this covers: the WordPress and PHP versions Nemtly Jobs needs, and server 
 
 | Component | Minimum |
 |---|---|
-| WordPress | 6.4 |
+| WordPress | 6.6 |
 | PHP | 8.0 |
 
 Check your versions at **Tools → Site Health → Info**, under **WordPress** and **Server**. If PHP is too old, ask your host to upgrade it.
+
+On WordPress 6.4 and 6.5 the plugin activates, but the job board, dashboards, job form and admin screens load blank. Update WordPress to 6.6 or later.
 
 ## Résumé protection on nginx
 

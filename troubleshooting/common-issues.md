@@ -16,6 +16,7 @@ _What this covers: the problems site owners run into most often, and how to fix 
 | A page shows nothing, or raw shortcode text | The page isn't assigned, or the shortcode is mistyped | Check **Settings → Pages**, and use **Create Missing Pages** if needed. Compare the shortcode with [Shortcodes](../display/shortcodes.md) |
 | New jobs don't appear | The job is pending review or awaiting payment, or a page cache is serving an old copy | Check **Nemtly Jobs → Jobs → Pending**. Clear your caching plugin's cache |
 | Job or company pages show "page not found" | Permalinks need refreshing after a slug change | Go to **Settings → Permalinks** and click **Save Changes** |
+| The job board, dashboards or admin screens are blank | WordPress is older than 6.6 | Update WordPress. See [System Requirements](../getting-started/system-requirements.md) |
 | The board looks unstyled or buttons do nothing | An optimization plugin is combining or delaying scripts | Clear caches, then exclude Nemtly Jobs scripts from optimization |
 | Appearance changes don't show | Cached CSS or pages | Save the Appearance tab again and clear your page cache |
 
